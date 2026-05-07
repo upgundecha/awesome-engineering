@@ -255,6 +255,10 @@
 * [Blog](https://medium.com/@Pinterest_Engineering) | [RSS Feed](https://medium.com/feed/@Pinterest_Engineering)
 * Twitter [@PinterestEng](https://twitter.com/PinterestEng)
 
+## Platform Engineering
+* [Blog](https://platformengineering.org/blog)
+* [GitHub Page](https://github.com/platformengineering)
+
 ## Postman
 * [Blog](https://medium.com/better-practices) | [RSS Feed](https://medium.com/feed/better-practices)
 * [GitHub Page](https://github.com/postmanlabs)
